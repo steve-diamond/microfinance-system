@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Empowering communities through accessible financial services. We provide micro-loans, savings, and insurance to help you achieve your goals.">
+    <title>MicroFinance Plus - Empowering Financial Freedom</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">
+                <span>💰</span>
+                <span>MicroFinance Plus</span>
+            </a>
+            <button class="nav-toggle" aria-label="Toggle navigation">☰</button>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+                <li><a href="services.html" class="nav-link">Services</a></li>
+                <li><a href="branches.html" class="nav-link">Branches</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+                <li><a href="admin.html" class="nav-link">Admin</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Empowering Financial Freedom</h1>
+                <p>We believe everyone deserves access to financial services. Join thousands who have transformed their lives through our microfinance solutions.</p>
+                <div class="hero-buttons">
+                    <a href="services.html" class="btn btn-primary">Explore Services</a>
+                    <a href="contact.html" class="btn btn-outline">Contact Us</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="section">
+        <div class="container">
+            <h2 class="section-title">Our Services</h2>
+            <p class="section-subtitle">Comprehensive financial solutions designed to meet your needs and support your growth.</p>
+            
+            <div class="services-grid">
+                <div class="service-card card">
+                    <div class="service-icon">💵</div>
+                    <h3>Micro Loans</h3>
+                    <p>Small loans with flexible terms to help start or grow your business. Quick approval and competitive interest rates.</p>
+                    <a href="services.html#loans" class="btn btn-primary" style="margin-top: 1rem;">Learn More</a>
+                </div>
+                
+                <div class="service-card card">
+                    <div class="service-icon">💰</div>
+                    <h3>Savings Accounts</h3>
+                    <p>Secure savings options with attractive interest rates. Build your financial future with our various savings plans.</p>
+                    <a href="services.html#savings" class="btn btn-primary" style="margin-top: 1rem;">Learn More</a>
+                </div>
+                
+                <div class="service-card card">
+                    <div class="service-icon">🛡️</div>
+                    <h3>Insurance Products</h3>
+                    <p>Protect yourself and your family with comprehensive insurance coverage tailored to your needs.</p>
+                    <a href="services.html#insurance" class="btn btn-primary" style="margin-top: 1rem;">Learn More</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Statistics Section -->
+    <section class="section stats-section">
+        <div class="container">
+            <h2 class="section-title">Our Impact</h2>
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-number" data-target="15000">0</div>
+                    <div class="stat-label">Active Clients</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number" data-target="45000000">0</div>
+                    <div class="stat-label">Loans Disbursed ($)</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number" data-target="8">0</div>
+                    <div class="stat-label">Branch Locations</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number" data-target="98">0</div>
+                    <div class="stat-label">Success Rate (%)</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Branch Preview Section -->
+    <section class="section">
+        <div class="container">
+            <h2 class="section-title">Our Branches</h2>
+            <p class="section-subtitle">Visit any of our conveniently located branches for personalized service.</p>
+            
+            <div class="branches-grid" id="branch-preview">
+                <!-- Branches will be loaded dynamically -->
+            </div>
+            
+            <div style="text-align: center; margin-top: 2rem;">
+                <a href="branches.html" class="btn btn-primary">View All Branches</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="section" style="background-color: #ecf0f1;">
+        <div class="container">
+            <h2 class="section-title">What Our Clients Say</h2>
+            <p class="section-subtitle">Real stories from real people who have transformed their lives with our services.</p>
+            
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <p class="testimonial-quote">"MicroFinance Plus helped me start my small catering business. The loan process was simple, and the support has been incredible. I've been able to grow my business and provide for my family."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">MJ</div>
+                        <div class="author-info">
+                            <h4>Maria Johnson</h4>
+                            <p>Small Business Owner, New York</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="testimonial-card">
+                    <p class="testimonial-quote">"The agricultural loan I received allowed me to purchase better equipment and increase my farm's productivity. The staff understood my needs and worked with me every step of the way."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">RT</div>
+                        <div class="author-info">
+                            <h4>Robert Thompson</h4>
+                            <p>Farmer, Phoenix</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="testimonial-card">
+                    <p class="testimonial-quote">"Thanks to their education loan, my daughter is now attending college. The flexible payment terms made it possible for us to invest in her future without financial stress."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">SP</div>
+                        <div class="author-info">
+                            <h4>Sarah Patel</h4>
+                            <p>Parent, Chicago</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action Section -->
+    <section class="section" style="background: linear-gradient(135deg, #2c3e50 0%, #3498db 100%); color: white;">
+        <div class="container" style="text-align: center;">
+            <h2 style="color: white; margin-bottom: 1rem;">Ready to Transform Your Financial Future?</h2>
+            <p style="font-size: 1.125rem; margin-bottom: 2rem; opacity: 0.9;">Join thousands of satisfied clients who have achieved their financial goals with us.</p>
+            <div style="display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap;">
+                <a href="services.html" class="btn btn-secondary">View Services</a>
+                <a href="contact.html" class="btn btn-outline" style="border-color: white; color: white;">Get Started Today</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>MicroFinance Plus</h3>
+                    <p>Empowering communities through accessible financial services since 2010.</p>
+                    <div class="social-links">
+                        <a href="#" class="social-link" aria-label="Facebook">📘</a>
+                        <a href="#" class="social-link" aria-label="Twitter">🐦</a>
+                        <a href="#" class="social-link" aria-label="LinkedIn">💼</a>
+                        <a href="#" class="social-link" aria-label="Instagram">📷</a>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <a href="about.html">About Us</a>
+                    <a href="services.html">Services</a>
+                    <a href="branches.html">Find a Branch</a>
+                    <a href="contact.html">Contact</a>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Services</h3>
+                    <a href="services.html#loans">Loans</a>
+                    <a href="services.html#savings">Savings</a>
+                    <a href="services.html#insurance">Insurance</a>
+                    <a href="services.html#apply">Apply Now</a>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Contact</h3>
+                    <p>📞 1-800-MICRO-FIN</p>
+                    <p>✉️ info@microfinanceplus.com</p>
+                    <p>📍 123 Financial District<br>New York, NY 10005</p>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2024 MicroFinance Plus. All rights reserved. | <a href="#">Privacy Policy</a> | <a href="#">Terms of Service</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="js/main.js"></script>
+</body>
+</html>

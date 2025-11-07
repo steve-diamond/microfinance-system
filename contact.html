@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Get in touch with MicroFinance Plus. Contact us for inquiries, support, or to schedule a visit to our branch.">
+    <title>Contact Us - MicroFinance Plus</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">
+                <span>💰</span>
+                <span>MicroFinance Plus</span>
+            </a>
+            <button class="nav-toggle" aria-label="Toggle navigation">☰</button>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+                <li><a href="services.html" class="nav-link">Services</a></li>
+                <li><a href="branches.html" class="nav-link">Branches</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+                <li><a href="admin.html" class="nav-link">Admin</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="hero" style="padding: 3rem 0;">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Contact Us</h1>
+                <p>We're here to help. Reach out to us with any questions or concerns.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Form and Info -->
+    <section class="section">
+        <div class="container">
+            <div class="grid-2">
+                <!-- Contact Form -->
+                <div>
+                    <div class="card">
+                        <h2 style="margin-bottom: 1.5rem;">Send Us a Message</h2>
+                        <form id="contact-form">
+                            <div class="form-group">
+                                <label for="name" class="form-label">Full Name *</label>
+                                <input 
+                                    type="text" 
+                                    id="name" 
+                                    name="name" 
+                                    class="form-control" 
+                                    required
+                                    aria-required="true">
+                                <div class="form-error"></div>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="email" class="form-label">Email Address *</label>
+                                <input 
+                                    type="email" 
+                                    id="email" 
+                                    name="email" 
+                                    class="form-control" 
+                                    required
+                                    aria-required="true">
+                                <div class="form-error"></div>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="phone" class="form-label">Phone Number *</label>
+                                <input 
+                                    type="tel" 
+                                    id="phone" 
+                                    name="phone" 
+                                    class="form-control" 
+                                    placeholder="(123) 456-7890"
+                                    required
+                                    aria-required="true">
+                                <div class="form-error"></div>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="subject" class="form-label">Subject *</label>
+                                <select id="subject" name="subject" class="form-control" required aria-required="true">
+                                    <option value="">-- Select a Subject --</option>
+                                    <option value="loan-inquiry">Loan Inquiry</option>
+                                    <option value="savings-account">Savings Account</option>
+                                    <option value="insurance">Insurance</option>
+                                    <option value="support">Customer Support</option>
+                                    <option value="complaint">Complaint</option>
+                                    <option value="other">Other</option>
+                                </select>
+                                <div class="form-error"></div>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="message" class="form-label">Message *</label>
+                                <textarea 
+                                    id="message" 
+                                    name="message" 
+                                    class="form-control" 
+                                    rows="5"
+                                    required
+                                    aria-required="true"></textarea>
+                                <div class="form-error"></div>
+                            </div>
+                            
+                            <div id="form-message"></div>
+                            
+                            <button type="submit" class="btn btn-primary" style="width: 100%;">Send Message</button>
+                        </form>
+                    </div>
+                </div>
+                
+                <!-- Contact Information -->
+                <div>
+                    <!-- Head Office -->
+                    <div class="card" style="margin-bottom: 1.5rem;">
+                        <h3 style="margin-bottom: 1rem;">Head Office</h3>
+                        <div class="contact-detail">
+                            <span>📍</span>
+                            <span>123 Financial District<br>New York, NY 10005<br>United States</span>
+                        </div>
+                        <div class="contact-detail">
+                            <span>📞</span>
+                            <span><a href="tel:1-800-642-7634">1-800-MICRO-FIN (1-800-642-7634)</a></span>
+                        </div>
+                        <div class="contact-detail">
+                            <span>✉️</span>
+                            <span><a href="mailto:info@microfinanceplus.com">info@microfinanceplus.com</a></span>
+                        </div>
+                    </div>
+                    
+                    <!-- Working Hours -->
+                    <div class="card" style="margin-bottom: 1.5rem;">
+                        <h3 style="margin-bottom: 1rem;">Working Hours</h3>
+                        <div class="contact-detail">
+                            <span>📅</span>
+                            <span><strong>Monday - Friday:</strong><br>9:00 AM - 5:00 PM</span>
+                        </div>
+                        <div class="contact-detail">
+                            <span>📅</span>
+                            <span><strong>Saturday:</strong><br>9:00 AM - 1:00 PM</span>
+                        </div>
+                        <div class="contact-detail">
+                            <span>📅</span>
+                            <span><strong>Sunday:</strong><br>Closed</span>
+                        </div>
+                    </div>
+                    
+                    <!-- Department Contacts -->
+                    <div class="card">
+                        <h3 style="margin-bottom: 1rem;">Department Contacts</h3>
+                        <div class="contact-detail">
+                            <span>💼</span>
+                            <span><strong>Loans Department:</strong><br>
+                            <a href="mailto:loans@microfinanceplus.com">loans@microfinanceplus.com</a></span>
+                        </div>
+                        <div class="contact-detail">
+                            <span>💰</span>
+                            <span><strong>Accounts & Savings:</strong><br>
+                            <a href="mailto:accounts@microfinanceplus.com">accounts@microfinanceplus.com</a></span>
+                        </div>
+                        <div class="contact-detail">
+                            <span>🛡️</span>
+                            <span><strong>Insurance:</strong><br>
+                            <a href="mailto:insurance@microfinanceplus.com">insurance@microfinanceplus.com</a></span>
+                        </div>
+                        <div class="contact-detail">
+                            <span>🆘</span>
+                            <span><strong>Customer Support:</strong><br>
+                            <a href="mailto:support@microfinanceplus.com">support@microfinanceplus.com</a></span>
+                        </div>
+                        <div class="contact-detail">
+                            <span>👥</span>
+                            <span><strong>Human Resources:</strong><br>
+                            <a href="mailto:hr@microfinanceplus.com">hr@microfinanceplus.com</a></span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Map Section -->
+    <section class="section" style="background-color: #ecf0f1;">
+        <div class="container">
+            <h2 class="section-title">Find Us on the Map</h2>
+            <div class="card">
+                <!-- Placeholder for Google Maps -->
+                <div style="width: 100%; height: 400px; background: linear-gradient(135deg, #3498db 0%, #2c3e50 100%); border-radius: 8px; display: flex; align-items: center; justify-content: center; color: white; font-size: 1.125rem;">
+                    <div style="text-align: center;">
+                        <div style="font-size: 4rem; margin-bottom: 1rem;">🗺️</div>
+                        <p>Head Office Location</p>
+                        <p style="opacity: 0.8;">123 Financial District, New York, NY 10005</p>
+                        <a href="https://maps.google.com" target="_blank" class="btn btn-outline" style="margin-top: 1rem; border-color: white; color: white;">Open in Google Maps</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Social Media Section -->
+    <section class="section">
+        <div class="container" style="text-align: center;">
+            <h2 class="section-title">Connect With Us</h2>
+            <p class="section-subtitle">Follow us on social media for updates, tips, and success stories.</p>
+            <div class="social-links" style="justify-content: center; font-size: 2rem;">
+                <a href="#" class="social-link" aria-label="Facebook">📘</a>
+                <a href="#" class="social-link" aria-label="Twitter">🐦</a>
+                <a href="#" class="social-link" aria-label="LinkedIn">💼</a>
+                <a href="#" class="social-link" aria-label="Instagram">📷</a>
+                <a href="#" class="social-link" aria-label="YouTube">📺</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>MicroFinance Plus</h3>
+                    <p>Empowering communities through accessible financial services since 2010.</p>
+                    <div class="social-links">
+                        <a href="#" class="social-link" aria-label="Facebook">📘</a>
+                        <a href="#" class="social-link" aria-label="Twitter">🐦</a>
+                        <a href="#" class="social-link" aria-label="LinkedIn">💼</a>
+                        <a href="#" class="social-link" aria-label="Instagram">📷</a>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <a href="about.html">About Us</a>
+                    <a href="services.html">Services</a>
+                    <a href="branches.html">Find a Branch</a>
+                    <a href="contact.html">Contact</a>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Services</h3>
+                    <a href="services.html#loans">Loans</a>
+                    <a href="services.html#savings">Savings</a>
+                    <a href="services.html#insurance">Insurance</a>
+                    <a href="services.html#apply">Apply Now</a>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Contact</h3>
+                    <p>📞 1-800-MICRO-FIN</p>
+                    <p>✉️ info@microfinanceplus.com</p>
+                    <p>📍 123 Financial District<br>New York, NY 10005</p>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2024 MicroFinance Plus. All rights reserved. | <a href="#">Privacy Policy</a> | <a href="#">Terms of Service</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="js/main.js"></script>
+    <script>
+        // Contact Form Validation and Submission
+        document.getElementById('contact-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            // Get form values
+            const name = document.getElementById('name');
+            const email = document.getElementById('email');
+            const phone = document.getElementById('phone');
+            const subject = document.getElementById('subject');
+            const message = document.getElementById('message');
+            
+            let isValid = true;
+            
+            // Validate name
+            if (!validateRequired(name.value)) {
+                showError(name, 'Name is required');
+                isValid = false;
+            } else {
+                showSuccess(name);
+            }
+            
+            // Validate email
+            if (!validateRequired(email.value)) {
+                showError(email, 'Email is required');
+                isValid = false;
+            } else if (!validateEmail(email.value)) {
+                showError(email, 'Please enter a valid email address');
+                isValid = false;
+            } else {
+                showSuccess(email);
+            }
+            
+            // Validate phone
+            if (!validateRequired(phone.value)) {
+                showError(phone, 'Phone number is required');
+                isValid = false;
+            } else if (!validatePhone(phone.value)) {
+                showError(phone, 'Please enter a valid phone number');
+                isValid = false;
+            } else {
+                showSuccess(phone);
+            }
+            
+            // Validate subject
+            if (!validateRequired(subject.value)) {
+                showError(subject, 'Please select a subject');
+                isValid = false;
+            } else {
+                showSuccess(subject);
+            }
+            
+            // Validate message
+            if (!validateRequired(message.value)) {
+                showError(message, 'Message is required');
+                isValid = false;
+            } else if (message.value.trim().length < 10) {
+                showError(message, 'Message must be at least 10 characters');
+                isValid = false;
+            } else {
+                showSuccess(message);
+            }
+            
+            // If form is valid, show success message
+            if (isValid) {
+                const formMessage = document.getElementById('form-message');
+                formMessage.innerHTML = '<div class="alert alert-success">Thank you for your message! We\'ll get back to you within 24 hours.</div>';
+                
+                // Clear form
+                this.reset();
+                
+                // Clear validation states
+                document.querySelectorAll('.form-control').forEach(input => {
+                    clearValidation(input);
+                });
+                
+                // Scroll to success message
+                formMessage.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+                
+                // Hide message after 5 seconds
+                setTimeout(() => {
+                    formMessage.innerHTML = '';
+                }, 5000);
+            }
+        });
+    </script>
+</body>
+</html>

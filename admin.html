@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Admin Dashboard for MicroFinance Plus - Manage branches, view statistics, and update services.">
+    <title>Admin Dashboard - MicroFinance Plus</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">
+                <span>💰</span>
+                <span>MicroFinance Plus</span>
+            </a>
+            <button class="nav-toggle" aria-label="Toggle navigation">☰</button>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+                <li><a href="services.html" class="nav-link">Services</a></li>
+                <li><a href="branches.html" class="nav-link">Branches</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+                <li><a href="admin.html" class="nav-link">Admin</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Dashboard Header -->
+    <section class="dashboard-header">
+        <div class="container">
+            <h1>Admin Dashboard</h1>
+            <p>Manage branches, view statistics, and monitor operations</p>
+        </div>
+    </section>
+
+    <!-- Statistics Section -->
+    <section class="section" style="padding-top: 2rem;">
+        <div class="container">
+            <h2 style="margin-bottom: 1.5rem;">Overview Statistics</h2>
+            <div class="dashboard-stats">
+                <div class="stat-card-admin">
+                    <h3>Total Branches</h3>
+                    <div class="stat-value" id="stat-branches">0</div>
+                </div>
+                
+                <div class="stat-card-admin green">
+                    <h3>Active Clients</h3>
+                    <div class="stat-value" id="stat-clients">0</div>
+                </div>
+                
+                <div class="stat-card-admin orange">
+                    <h3>Total Loans</h3>
+                    <div class="stat-value" id="stat-loans">$0</div>
+                </div>
+                
+                <div class="stat-card-admin red">
+                    <h3>Total Deposits</h3>
+                    <div class="stat-value" id="stat-deposits">$0</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Branch Management Section -->
+    <section class="section" style="padding-top: 0;">
+        <div class="container">
+            <div class="admin-section">
+                <div class="admin-section-header">
+                    <h2>Branch Management</h2>
+                    <button id="add-branch-btn" class="btn btn-primary">+ Add New Branch</button>
+                </div>
+                
+                <div class="table-container">
+                    <table class="table">
+                        <thead>
+                            <tr>
+                                <th>ID</th>
+                                <th>Branch Name</th>
+                                <th>Location</th>
+                                <th>Manager</th>
+                                <th>Phone</th>
+                                <th>Actions</th>
+                            </tr>
+                        </thead>
+                        <tbody id="branches-table-body">
+                            <!-- Table rows will be populated dynamically -->
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Service Management Section -->
+    <section class="section" style="padding-top: 0;">
+        <div class="container">
+            <div class="admin-section">
+                <div class="admin-section-header">
+                    <h2>Service Overview</h2>
+                </div>
+                
+                <div class="grid-3">
+                    <div class="card" style="text-align: center;">
+                        <div style="font-size: 3rem; margin-bottom: 1rem; color: #3498db;">💵</div>
+                        <h3>Loan Products</h3>
+                        <p style="font-size: 2rem; font-weight: 700; color: #3498db; margin: 1rem 0;">5</p>
+                        <p style="color: #7f8c8d;">Active loan types</p>
+                    </div>
+                    
+                    <div class="card" style="text-align: center;">
+                        <div style="font-size: 3rem; margin-bottom: 1rem; color: #27ae60;">💰</div>
+                        <h3>Savings Products</h3>
+                        <p style="font-size: 2rem; font-weight: 700; color: #27ae60; margin: 1rem 0;">4</p>
+                        <p style="color: #7f8c8d;">Active savings plans</p>
+                    </div>
+                    
+                    <div class="card" style="text-align: center;">
+                        <div style="font-size: 3rem; margin-bottom: 1rem; color: #e74c3c;">🛡️</div>
+                        <h3>Insurance Products</h3>
+                        <p style="font-size: 2rem; font-weight: 700; color: #e74c3c; margin: 1rem 0;">4</p>
+                        <p style="color: #7f8c8d;">Active insurance plans</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Client Overview Section -->
+    <section class="section" style="padding-top: 0; padding-bottom: 3rem;">
+        <div class="container">
+            <div class="admin-section">
+                <div class="admin-section-header">
+                    <h2>Client Overview</h2>
+                </div>
+                
+                <div class="grid-2">
+                    <div class="card">
+                        <h3 style="margin-bottom: 1rem;">Client Distribution</h3>
+                        <div style="display: flex; justify-content: space-between; align-items: center; padding: 1rem 0; border-bottom: 1px solid #ecf0f1;">
+                            <span>Micro Loan Clients</span>
+                            <strong style="color: #3498db;">6,500</strong>
+                        </div>
+                        <div style="display: flex; justify-content: space-between; align-items: center; padding: 1rem 0; border-bottom: 1px solid #ecf0f1;">
+                            <span>SME Clients</span>
+                            <strong style="color: #3498db;">3,200</strong>
+                        </div>
+                        <div style="display: flex; justify-content: space-between; align-items: center; padding: 1rem 0; border-bottom: 1px solid #ecf0f1;">
+                            <span>Savings Account Holders</span>
+                            <strong style="color: #27ae60;">8,900</strong>
+                        </div>
+                        <div style="display: flex; justify-content: space-between; align-items: center; padding: 1rem 0;">
+                            <span>Insurance Policyholders</span>
+                            <strong style="color: #e74c3c;">4,100</strong>
+                        </div>
+                    </div>
+                    
+                    <div class="card">
+                        <h3 style="margin-bottom: 1rem;">Performance Metrics</h3>
+                        <div style="display: flex; justify-content: space-between; align-items: center; padding: 1rem 0; border-bottom: 1px solid #ecf0f1;">
+                            <span>Loan Approval Rate</span>
+                            <strong style="color: #27ae60;">94%</strong>
+                        </div>
+                        <div style="display: flex; justify-content: space-between; align-items: center; padding: 1rem 0; border-bottom: 1px solid #ecf0f1;">
+                            <span>Repayment Success Rate</span>
+                            <strong style="color: #27ae60;">98%</strong>
+                        </div>
+                        <div style="display: flex; justify-content: space-between; align-items: center; padding: 1rem 0; border-bottom: 1px solid #ecf0f1;">
+                            <span>Customer Satisfaction</span>
+                            <strong style="color: #27ae60;">96%</strong>
+                        </div>
+                        <div style="display: flex; justify-content: space-between; align-items: center; padding: 1rem 0;">
+                            <span>Default Rate</span>
+                            <strong style="color: #e74c3c;">2%</strong>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Add/Edit Branch Modal -->
+    <div id="branch-modal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2 id="modal-title" class="modal-title">Add New Branch</h2>
+                <button class="modal-close" aria-label="Close modal">&times;</button>
+            </div>
+            
+            <div class="modal-body">
+                <form id="branch-form">
+                    <div class="form-group">
+                        <label for="branch-name" class="form-label">Branch Name *</label>
+                        <input type="text" id="branch-name" class="form-control" required>
+                        <div class="form-error"></div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="branch-address" class="form-label">Street Address *</label>
+                        <input type="text" id="branch-address" class="form-control" required>
+                        <div class="form-error"></div>
+                    </div>
+                    
+                    <div class="grid-3" style="gap: 1rem;">
+                        <div class="form-group">
+                            <label for="branch-city" class="form-label">City *</label>
+                            <input type="text" id="branch-city" class="form-control" required>
+                            <div class="form-error"></div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="branch-state" class="form-label">State *</label>
+                            <input type="text" id="branch-state" class="form-control" placeholder="e.g., NY" required>
+                            <div class="form-error"></div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="branch-zip" class="form-label">ZIP Code *</label>
+                            <input type="text" id="branch-zip" class="form-control" pattern="\d{5}" required>
+                            <div class="form-error"></div>
+                        </div>
+                    </div>
+                    
+                    <div class="grid-2" style="gap: 1rem;">
+                        <div class="form-group">
+                            <label for="branch-phone" class="form-label">Phone Number *</label>
+                            <input type="tel" id="branch-phone" class="form-control" placeholder="(123) 456-7890" required>
+                            <div class="form-error"></div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="branch-email" class="form-label">Email Address *</label>
+                            <input type="email" id="branch-email" class="form-control" required>
+                            <div class="form-error"></div>
+                        </div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="branch-manager" class="form-label">Manager Name *</label>
+                        <input type="text" id="branch-manager" class="form-control" required>
+                        <div class="form-error"></div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="branch-hours" class="form-label">Working Hours *</label>
+                        <input type="text" id="branch-hours" class="form-control" 
+                               placeholder="e.g., Mon-Fri: 9:00 AM - 5:00 PM" required>
+                        <div class="form-error"></div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label class="form-label">Available Services *</label>
+                        <div id="services-checkboxes" style="display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 0.5rem; margin-top: 0.5rem;">
+                            <!-- Service checkboxes will be populated dynamically -->
+                        </div>
+                    </div>
+                </form>
+            </div>
+            
+            <div class="modal-footer">
+                <button type="button" id="cancel-btn" class="btn btn-outline">Cancel</button>
+                <button type="submit" form="branch-form" class="btn btn-primary">Save Branch</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>MicroFinance Plus</h3>
+                    <p>Empowering communities through accessible financial services since 2010.</p>
+                    <div class="social-links">
+                        <a href="#" class="social-link" aria-label="Facebook">📘</a>
+                        <a href="#" class="social-link" aria-label="Twitter">🐦</a>
+                        <a href="#" class="social-link" aria-label="LinkedIn">💼</a>
+                        <a href="#" class="social-link" aria-label="Instagram">📷</a>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <a href="about.html">About Us</a>
+                    <a href="services.html">Services</a>
+                    <a href="branches.html">Find a Branch</a>
+                    <a href="contact.html">Contact</a>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Services</h3>
+                    <a href="services.html#loans">Loans</a>
+                    <a href="services.html#savings">Savings</a>
+                    <a href="services.html#insurance">Insurance</a>
+                    <a href="services.html#apply">Apply Now</a>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Contact</h3>
+                    <p>📞 1-800-MICRO-FIN</p>
+                    <p>✉️ info@microfinanceplus.com</p>
+                    <p>📍 123 Financial District<br>New York, NY 10005</p>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2024 MicroFinance Plus. All rights reserved. | <a href="#">Privacy Policy</a> | <a href="#">Terms of Service</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="js/main.js"></script>
+    <script src="js/admin.js"></script>
+</body>
+</html>
