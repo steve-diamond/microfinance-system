@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Find a MicroFinance Plus branch near you. Search by location and filter by available services.">
+    <title>Our Branches - MicroFinance Plus</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">
+                <span>💰</span>
+                <span>MicroFinance Plus</span>
+            </a>
+            <button class="nav-toggle" aria-label="Toggle navigation">☰</button>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+                <li><a href="services.html" class="nav-link">Services</a></li>
+                <li><a href="branches.html" class="nav-link">Branches</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+                <li><a href="admin.html" class="nav-link">Admin</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="hero" style="padding: 3rem 0;">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Find a Branch</h1>
+                <p>Visit any of our conveniently located branches for personalized financial services.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Search and Filter Section -->
+    <section class="section">
+        <div class="container">
+            <div class="search-filter-section">
+                <h3 style="margin-bottom: 1rem;">Search & Filter Branches</h3>
+                
+                <!-- Search Box -->
+                <div class="search-box">
+                    <input 
+                        type="text" 
+                        id="branch-search" 
+                        class="search-input" 
+                        placeholder="Search by city, name, or manager..."
+                        aria-label="Search branches">
+                </div>
+                
+                <!-- Filter by Services -->
+                <div style="margin-top: 1.5rem;">
+                    <label class="filter-label">Filter by Services:</label>
+                    <div class="filter-group" id="service-filters">
+                        <!-- Service filters will be populated dynamically -->
+                    </div>
+                </div>
+                
+                <!-- Clear Filters Button -->
+                <div style="margin-top: 1rem;">
+                    <button id="clear-filters" class="btn btn-outline">Clear All Filters</button>
+                </div>
+                
+                <!-- Results Count -->
+                <div style="margin-top: 1rem;">
+                    <p id="results-count" class="text-muted"></p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Branches Grid -->
+    <section class="section" style="padding-top: 0;">
+        <div class="container">
+            <div class="branches-grid" id="branches-container">
+                <!-- Branches will be loaded dynamically -->
+                <div class="text-center" style="grid-column: 1 / -1;">
+                    <p class="text-muted">Loading branches...</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Info Section -->
+    <section class="section" style="background-color: #ecf0f1;">
+        <div class="container">
+            <h2 class="section-title">Why Visit Our Branches?</h2>
+            <div class="grid-3">
+                <div class="card" style="text-align: center;">
+                    <div style="font-size: 3rem; margin-bottom: 1rem;">👥</div>
+                    <h3>Personal Service</h3>
+                    <p style="color: #7f8c8d;">Our experienced staff provides personalized guidance for all your financial needs.</p>
+                </div>
+                
+                <div class="card" style="text-align: center;">
+                    <div style="font-size: 3rem; margin-bottom: 1rem;">⚡</div>
+                    <h3>Quick Processing</h3>
+                    <p style="color: #7f8c8d;">Fast loan approvals and account opening with minimal documentation.</p>
+                </div>
+                
+                <div class="card" style="text-align: center;">
+                    <div style="font-size: 3rem; margin-bottom: 1rem;">💡</div>
+                    <h3>Expert Advice</h3>
+                    <p style="color: #7f8c8d;">Get professional financial advice tailored to your unique situation.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact CTA -->
+    <section class="section">
+        <div class="container" style="text-align: center;">
+            <h2 style="margin-bottom: 1rem;">Can't Find a Nearby Branch?</h2>
+            <p style="font-size: 1.125rem; color: #7f8c8d; margin-bottom: 2rem;">Contact us to learn about online services or upcoming branch locations.</p>
+            <div style="display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap;">
+                <a href="contact.html" class="btn btn-primary">Contact Us</a>
+                <a href="services.html" class="btn btn-secondary">Explore Services</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>MicroFinance Plus</h3>
+                    <p>Empowering communities through accessible financial services since 2010.</p>
+                    <div class="social-links">
+                        <a href="#" class="social-link" aria-label="Facebook">📘</a>
+                        <a href="#" class="social-link" aria-label="Twitter">🐦</a>
+                        <a href="#" class="social-link" aria-label="LinkedIn">💼</a>
+                        <a href="#" class="social-link" aria-label="Instagram">📷</a>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <a href="about.html">About Us</a>
+                    <a href="services.html">Services</a>
+                    <a href="branches.html">Find a Branch</a>
+                    <a href="contact.html">Contact</a>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Services</h3>
+                    <a href="services.html#loans">Loans</a>
+                    <a href="services.html#savings">Savings</a>
+                    <a href="services.html#insurance">Insurance</a>
+                    <a href="services.html#apply">Apply Now</a>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Contact</h3>
+                    <p>📞 1-800-MICRO-FIN</p>
+                    <p>✉️ info@microfinanceplus.com</p>
+                    <p>📍 123 Financial District<br>New York, NY 10005</p>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2024 MicroFinance Plus. All rights reserved. | <a href="#">Privacy Policy</a> | <a href="#">Terms of Service</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="js/main.js"></script>
+    <script src="js/branches.js"></script>
+</body>
+</html>
